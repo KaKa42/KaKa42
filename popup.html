@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contest Helper</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 14px;
+        width: 280px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+      p {
+        margin: 0 0 10px;
+        font-size: 12px;
+        line-height: 1.4;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        border: 0;
+        border-radius: 8px;
+        background: #6c2cff;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #5420cb;
+      }
+      #status {
+        margin-top: 10px;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>HBO Max Contest Helper</h1>
+    <p>
+      Open the contest page, then press the button below. The helper will attempt
+      to click through the flow.
+    </p>
+    <button id="run">Run automation now</button>
+    <div id="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
